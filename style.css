@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Orbitron:wght@400..900&family=Quicksand:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+:root {
+    --fundo: #121212;
+    --laranja: #FF9C3F;
+    --azul: #102A43;
+    --vermelho: #830701;
+    --branco: #ffffff;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    min-height: 100vh;
+    background-color: var(--fundo);
+}
+
+.container {
+    position: relative;
+    width: 850px;
+    height: 550px;
+    background: #121212;
+    border-radius: 30px;
+    box-shadow: 0 0 30px #F9870F;
+    margin: 20px;
+    overflow: hidden;
+}
+
+.banner-area {
+    width: 80%;
+    max-width: 1500px;
+    margin: 100px auto 0;
+}
+
+.banner-image {
+    width: 1500px;
+    height: 900px;
+    display: block;
+    border-radius: 28px;
+    object-fit: cover;
+}
+
+/* ----------------Menu---------------- */
+
+header {
+    height: 200px;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.espaco_lateral {
+    width: 80%;
+    max-width: 1280px;
+    margin: 40px auto 0;
+}
+
+header img {
+    width: 255px;
+    max-width: 70%;
+    height: 120px;
+}
+
+
+.menu {
+    display: flex;
+    gap: 120px;
+    align-items: center;
+    margin-left: 80px;
+}
+
+header section {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.menu a {
+    font-size: 24px;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+    color: var(--branco);
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: 0.5s ease;
+}
+
+.menu a:hover {
+    color: var(--laranja);
+    transform: translateY(-2px);
+    text-decoration: underline;
+}
+
+header a {
+    text-decoration: none;
+}
+
+
+/* -----------------------Login---------------------- */
+
+
+:root {
+    --btn-bg: #F9870F;
+    /* cor principal */
+    --btn-color: #ffffff;
+    /* texto */
+    --btn-radius: 10px;
+    --btn-padding: 12px 18px;
+    --btn-shadow: 0 6px 18px rgba(255, 156, 63, 0.18);
+    --btn-transition: 180ms cubic-bezier(.2, .9, .2, 1);
+}
+
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 0;
+    cursor: pointer;
+    font-family: 'Quicksand', sans-serif;
+    padding: var(--btn-padding);
+    border-radius: var(--btn-radius);
+    transition: transform var(--btn-transition), box-shadow var(--btn-transition), background-color var(--btn-transition), opacity var(--btn-transition);
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+.btn-login {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: var(--fundo);
+    color: var(--branco);
+    border: solid 2px var(--branco);
+    box-shadow: rgba(255, 255, 255, 1);
+
+    padding: 12px 24px;
+    border-radius: 6px;
+
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-login:hover,
+.btn-login:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(255, 156, 63, 0.22);
+    color: #000;
+    background-color: var(--laranja);
+    border: none;
+    outline: none;
+}
+
+.btn-login:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+.btn-login:focus-visible {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--btn-bg) 15%, transparent), var(--btn-shadow);
+    border-radius: calc(var(--btn-radius) + 2px);
+}
+
+
+.btn-outline {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    box-shadow: none;
+}
+
+
+.btn-full {
+    width: 100%;
+    justify-content: center;
+}
+
+
+.btn.sm {
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.btn.lg {
+    font-size: 18px;
+    padding: 14px 22px;
+    border-radius: 12px;
+}
